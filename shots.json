@@ -1,5 +1,6 @@
 [
-  { "name": "1-start.jpg", "query": "?shot=start&seed=1" },
-  { "name": "2-play.jpg", "query": "?shot=play&seed=1" },
-  { "name": "3-end.jpg", "query": "?shot=end&seed=1" }
+  { "name": "1-start.png", "query": "opening scene: hotspots glow, Marlow speaks" },
+  { "name": "2-play.png", "query": "mid-game: pockets filling, workshop key found" },
+  { "name": "3-light.png", "query": "the beam returns over the harbor" },
+  { "name": "4-end.png", "query": "ending: The Light Returns" }
 ]
